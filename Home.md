@@ -1,1 +1,1 @@
-Welcome to the mmall wiki!
+网上电商项目接口文档。后台管理以backend标记，门户以portlet标记
